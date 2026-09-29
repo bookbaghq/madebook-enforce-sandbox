@@ -1,0 +1,11 @@
+{
+  "name": "madebook-enforce-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic repository for exercising MadeBook enforce mode.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
